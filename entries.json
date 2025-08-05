@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "text": "EthOS is not an app — it's the operating system of the entire decentralized web.",
+    "category": "vision",
+    "author": "ethereum_os",
+    "date": "2025-08-06T00:00:00.000Z",
+    "likes": 33,
+    "liked": false
+  },
+  {
+    "id": 2,
+    "text": "Wallets are browsers. Apps are just interfaces. EthOS dissolves the boundaries between them.",
+    "category": "infrastructure",
+    "author": "ethereum_os",
+    "date": "2025-08-06T00:00:00.000Z",
+    "likes": 27,
+    "liked": false
+  },
+  {
+    "id": 3,
+    "text": "When your wallet is your OS, every tap becomes a transaction, every swipe a smart contract.",
+    "category": "future",
+    "author": "ethereum_os",
+    "date": "2025-08-06T00:00:00.000Z",
+    "likes": 41,
+    "liked": false
+  },
+  {
+    "id": 4,
+    "text": "Forget home screens — EthOS makes the entire internet your native space.",
+    "category": "reimagine",
+    "author": "ethereum_os",
+    "date": "2025-08-06T00:00:00.000Z",
+    "likes": 18,
+    "liked": false
+  },
+  {
+    "id": 5,
+    "text": "Under EthOS, your digital identity isn't confined to a login — it lives across all experiences.",
+    "category": "identity",
+    "author": "ethereum_os",
+    "date": "2025-08-06T00:00:00.000Z",
+    "likes": 22,
+    "liked": false
+  }
+]

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EthOS Fragment Wall</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="terminal-bar">
+      <div class="terminal-controls">
+        <span class="control close"></span>
+        <span class="control minimize"></span>
+        <span class="control maximize"></span>
+      </div>
+      <div class="terminal-title">ethos@fragment-wall:~</div>
+    </div>
+
+    <main class="container">
+      <header class="hero">
+        <h1 class="pixel-text">ETHOS FRAGMENT WALL</h1>
+        <p class="typewriter">
+          A collective board for dreams, thoughts and visions...
+        </p>
+      </header>
+
+      <section class="submission-area">
+        <div class="terminal-input">
+          <span class="prompt">guest@ethos:~$ </span>
+          <textarea
+            id="fragment-input"
+            placeholder="type your fragment here..."
+            maxlength="250"
+          ></textarea>
+          <div class="char-counter"><span id="char-count">0</span>/250</div>
+        </div>
+
+        <div class="form-options">
+          <div class="option-group">
+            <label for="category">Category:</label>
+            <select id="category" class="pixel-select">
+              <option value="vision">Vision</option>
+              <option value="dream">Dream</option>
+              <option value="inspiration">Inspiration</option>
+              <option value="glitch">Glitch</option>
+              <option value="critique">Critique</option>
+              <option value="layer-zero">Layer Zero</option>
+            </select>
+          </div>
+
+          <div class="option-group">
+            <label for="author">Name (optional):</label>
+            <input
+              type="text"
+              id="author"
+              class="pixel-input"
+              placeholder="anonymous"
+            />
+          </div>
+
+          <div class="option-group">
+            <label for="image-upload" class="upload-label">
+              <span class="pixel-button">Upload Image (optional)</span>
+              <input type="file" id="image-upload" accept="image/*" />
+            </label>
+            <div id="image-preview" class="image-preview"></div>
+          </div>
+        </div>
+
+        <button id="submit-btn" class="pixel-button submit-btn">
+          SUBMIT TO WALL
+        </button>
+      </section>
+
+      <section class="wall-controls">
+        <button id="random-btn" class="pixel-button small">
+          RANDOM FRAGMENT
+        </button>
+        <button id="future-btn" class="pixel-button small">
+          FROM THE FUTURE
+        </button>
+        <select id="filter-category" class="pixel-select small">
+          <option value="all">ALL CATEGORIES</option>
+          <option value="vision">Vision</option>
+          <option value="dream">Dream</option>
+          <option value="inspiration">Inspiration</option>
+          <option value="glitch">Glitch</option>
+          <option value="critique">Critique</option>
+          <option value="layer-zero">Layer Zero</option>
+        </select>
+      </section>
+
+      <section id="fragment-wall" class="fragment-wall">
+        <!-- Fragments will be loaded here by JavaScript -->
+        <div class="wall-message">Loading community fragments...</div>
+      </section>
+
+      <footer class="terminal-footer">
+        <div class="scanlines"></div>
+        <p>ETHOS COLLECTIVE • COMMUNITY DRIVEN • OPEN SOURCE</p>
+        <p>All fragments are user-submitted and represent community visions</p>
+      </footer>
+    </main>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
